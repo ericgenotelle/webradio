@@ -69,7 +69,7 @@
 
 // #define PIN_SCL	          20     // 22
 // #define PIN_SDA	          21     // 21
-#define PIN_SCL	          9     // 22
+#define PIN_SCL	          3     // 22
 #define PIN_SDA	          8     // 21
 
 SSD1306Wire display(0x3c, PIN_SDA, PIN_SCL);    // ecran
@@ -78,7 +78,7 @@ RotaryEncoder encoder(PIN_ROT_IN1, PIN_ROT_IN2, RotaryEncoder::LatchMode::TWO03)
 ButtonsMan buttons;
 Audio audio;
 String SSID1   = "BoxGnl_5GHz";
-String SSID2  = "CnxTTT";
+String SSID2  = "relaiTTT";
 char ssid[50];
 String password = "wifiGenotelle";
 
@@ -649,7 +649,7 @@ void loop()
   loopKeyboard();
   loopEncoder();
   loopDisplay();
-  // loopButtons();
+  loopButtons();
   audio.loop();
 }
 
